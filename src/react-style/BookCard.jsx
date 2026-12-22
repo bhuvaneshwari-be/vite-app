@@ -25,7 +25,7 @@ export default function BookCard(){
 
                 <Col md={3}>
                     <Card>
-                        <Card.Img src={thelovehypothesis} height="300" variant="top"/>
+                        <Card.Img src={thelovehypo} height="300" variant="top"/>
                         <Card.Body>
                             <Card.Title>The Love Hypothesis</Card.Title>
                             <Card.Text>Author: Ali Hazelwood</Card.Text>
