@@ -1,5 +1,5 @@
 import {Card, Row, Col, Container, Button} from "react-bootstrap";
-import thelovehypothesis from '../assets/thelovehypothesis.jpg'
+import thelovehypo from '../assets/thelovehypo.jpg'
 import betterthanthemovies from '../assets/betterthanthemovies.jpg'
 import thespanishlovedeception from '../assets/thespanishlovedeception.jpg'
 import mydecemberdarling from '../assets/mydecemberdarling.jpg'
